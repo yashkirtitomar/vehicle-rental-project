@@ -1,0 +1,12 @@
+.metadata/
+RemoteSystemsTempFiles/
+target/
+.settings/
+.classpath
+.project
+*.launch
+customer-service1/
+feedback-service1/
+
+customer-service1/
+feedback-service1/
